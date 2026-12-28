@@ -4,7 +4,16 @@
     "vb_cash": null,
     "paper_cash": null
   },
-  "positions": [],
+  "positions": [
+    {
+      "strategy": "vb",
+      "code": "069500",
+      "name": "KODEX 200",
+      "qty": 123,
+      "entry": 80675.0,
+      "date": "20261228"
+    }
+  ],
   "trades": [
     {
       "일시": "2026-12-23 09:07",
@@ -40,5 +49,5 @@
       "사유": "목표가 80,552 돌파"
     }
   ],
-  "updated_at": "2026-12-28 09:06:47"
+  "updated_at": "2026-12-28 09:07:48"
 }
